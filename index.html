@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+
+#header, #footer {
+    display: block;           
+    border: 1px solid #000;
+    padding: 10px;
+    text-align: center;
+}
+
+#content {
+    display: block;           
+    overflow: hidden;         
+}
+
+
+#nav {
+    width: 25%;
+    display: block;           
+    float: left;              
+    padding: 10px;
+    border-right: 1px solid #000;
+}
+
+
+#main {
+    width: 75%;
+    display: block;           
+    float: left;              
+    padding: 10px;
+}
+
+
+.section {
+    display: block;           
+    border: 1px solid #000;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+
+#content::after {
+    content: "";
+    display: block;
+    clear: both;             
+}
+</style>
+</head>
+<body>
+    <div id="header">Blok nagłówkowy</div>
+
+<div id="content">
+    <div id="nav">
+        Blok nawigacyjny
+        <div class="nav-block">Blok 1</div>
+        <div class="nav-block">Blok 2</div>
+        <div class="nav-block">Blok 3</div>
+    </div>
+
+    <div id="main">
+        <div class="section">Sekcja 1</div>
+        <div class="section">Sekcja 2</div>
+        <div class="section">Sekcja 3</div>
+    </div>
+</div>
+
+<div id="footer">Blok stopki</div>
+</body>
+</html>
